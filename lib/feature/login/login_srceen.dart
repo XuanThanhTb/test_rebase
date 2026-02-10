@@ -65,15 +65,15 @@ class _LoginScreenState extends State<LoginScreen> {
                   const SizedBox(height: 32),
 
                   // Title
-                  Text(
-                    'Đăng Nhập',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      fontSize: 28,
-                      fontWeight: FontWeight.bold,
-                      color: Colors.blue[700],
-                    ),
-                  ),
+                  // Text(
+                  //   'Đăng Nhập',
+                  //   textAlign: TextAlign.center,
+                  //   style: TextStyle(
+                  //     fontSize: 28,
+                  //     fontWeight: FontWeight.bold,
+                  //     color: Colors.blue[700],
+                  //   ),
+                  // ),
                   const SizedBox(height: 8),
 
                   Text(
